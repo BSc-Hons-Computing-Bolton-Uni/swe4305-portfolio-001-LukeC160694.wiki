@@ -4,5 +4,5 @@
 ## [Logbook Week 3](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki/Logbook-Week-3-Classes-and-Objects)
 ## [Logbook Week 4](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki/Logbook-Week-4-Data-Structures-and-Collections)
 ## [Logbook Week 5](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki/Logbook-Week-5-Consolidation)
-# [Porject A](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki/Project-A)
+# [Project A](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki/Project-A-Playlist)
 # [Porject B](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki/Project-B)
