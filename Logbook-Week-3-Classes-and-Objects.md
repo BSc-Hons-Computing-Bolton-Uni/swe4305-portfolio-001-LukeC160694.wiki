@@ -8,3 +8,6 @@
 1. task 7
 1. task 8
 1. task 9
+1. task 10
+1. task 11
+1. task 12
