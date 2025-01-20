@@ -1,5 +1,5 @@
 [Home ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki)
-## work for Project B will go here 
+
 
 The aim of this project is to design and implement a console-based Java-based object-oriented application
 to manage student marks and grades for university modules on the Bolton University BSc(Hons) Computing
