@@ -5,6 +5,3 @@
 1. task 4
 1. task 5
 1. task 6
-1. task 7
-1. task 8
-1. task 9
