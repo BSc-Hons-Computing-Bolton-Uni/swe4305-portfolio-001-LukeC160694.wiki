@@ -1,4 +1,4 @@
-Introduction
-Logbook
-Project A
-Project B
+* Introduction
+* Logbook
+* Project A
+* Project B
