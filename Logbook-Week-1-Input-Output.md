@@ -26,7 +26,7 @@ Task 6
 
 
 
-
-1. task 7
-1. task 8
-1. task 9
+Task 7
+Task 8
+Task 9
+Once all tasks are done and screenshot for evidence they will all be put inn block of code separated for each section so it all runs as one and goes through each section in order. 
