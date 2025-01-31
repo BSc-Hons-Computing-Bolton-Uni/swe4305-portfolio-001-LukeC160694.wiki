@@ -27,9 +27,12 @@ Task 6 - Design a program for the user to input their age and have the program w
 <img width="452" alt="image" src="https://github.com/user-attachments/assets/44f1c210-78c5-451d-afc3-de5d4f8a77dc" />
 
 
+Task 7 - modifying task 6 to get the user to input their date of birth and have the program output how many days old they are.
+
+<img width="452" alt="image" src="https://github.com/user-attachments/assets/8b9f7a0f-4d1f-4807-a3c4-3e1d3dfdc455" />
 
 
-Task 7
+
 Task 8
 Task 9
 Once all tasks are done and screenshot for evidence they will all be put inn block of code separated for each section so it all runs as one and goes through each section in order. 
