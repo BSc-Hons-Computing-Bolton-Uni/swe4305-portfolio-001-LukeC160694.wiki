@@ -22,7 +22,10 @@ Task 5 - Program that takes two integers and then outputs in the same order and 
 <img width="452" alt="image" src="https://github.com/user-attachments/assets/1fe81e08-3a76-451d-813b-53ee004779c8" />
 
 
-Task 6
+Task 6 - Design a program for the user to input their age and have the program work out which year they were born and output it to the user. 
+
+<img width="452" alt="image" src="https://github.com/user-attachments/assets/44f1c210-78c5-451d-afc3-de5d4f8a77dc" />
+
 
 
 
