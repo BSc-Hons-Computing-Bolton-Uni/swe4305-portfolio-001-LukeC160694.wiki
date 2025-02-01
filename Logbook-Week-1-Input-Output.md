@@ -33,6 +33,12 @@ Task 7 - modifying task 6 to get the user to input their date of birth and have 
 
 
 
-Task 8
-Task 9
-Once all tasks are done and screenshot for evidence they will all be put inn block of code separated for each section so it all runs as one and goes through each section in order. 
+Task 8 - A program to convert feet into miles.
+
+<img width="452" alt="image" src="https://github.com/user-attachments/assets/8c7a8938-f5e3-4a81-83f5-233abe10e9b7" />
+
+Task 9 - A program that will calculate how much interest will be paid on money invested in a savings account, where the fixed rate is 1%. once the user has entered a deposit amount the program should display how much the user will have after the interest is paid at the end of the year. 
+
+<img width="452" alt="image" src="https://github.com/user-attachments/assets/bd394c6a-234c-446c-bc05-43080ce5822d" />
+
+Once all tasks are done and screenshot for evidence they will all be put in a block of code separated for each section so it all runs as one and goes through each section in order. 
