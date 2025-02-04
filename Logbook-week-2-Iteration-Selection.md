@@ -22,8 +22,22 @@
 
  task 6
 
+code 
+
+<img width="452" alt="image" src="https://github.com/user-attachments/assets/4201173c-ddbf-4fe1-97c7-507a1e75816e" />
+
+
+outcome 
+
+<img width="223" alt="image" src="https://github.com/user-attachments/assets/219eefe5-cdad-4c7d-9e80-8cd1461d5a1f" />
+
  task 7
+
+ <img width="452" alt="image" src="https://github.com/user-attachments/assets/e0c5fe7f-4f0b-4950-a9c9-2015242484ef" />
 
  task 8
 
- task 9
+ <img width="452" alt="image" src="https://github.com/user-attachments/assets/2d280110-545d-4799-a5cf-999dfa88ed83" />
+
+
+ 
