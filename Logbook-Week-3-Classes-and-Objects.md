@@ -21,15 +21,12 @@ type and a variable identified) - create an object of the class Course.
 9. Now write a method with the name 'enrol' to your Student class. This method should allow an
 object of the class Course to be passed in, and this should subsequently be assigned to the Student
 class attribute of type Course (you created in the previous step).
-
-10.Now modify the print method of the Student class so that it prints out the details of the course the
+10. Now modify the print method of the Student class so that it prints out the details of the course the
 student is enrolled on. Hint: can you call a method through the course attribute?
-
-11.Test that you can instantiate the Course class (passing in values for the course you are enrolled on:
+11. Test that you can instantiate the Course class (passing in values for the course you are enrolled on:
 the course name and code). Then call the 'enrol' method on the student object you created
 previously and pass in the object of course.
-
-12.Finally, test that the student object has enrolled on the course by calling the print method on the
+12. Finally, test that the student object has enrolled on the course by calling the print method on the
 student object. This should display both the student details as well as the course details.
 
 Code - 
