@@ -1,5 +1,7 @@
 [Home ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki)
 
+This section is for week 5 consolidation. It contains tasks 1-6 and works correctly. 
+
 Code - 
 
 <img width="724" alt="Screenshot 2025-03-03 at 09 05 14" src="https://github.com/user-attachments/assets/7c81f438-56c3-40bb-8281-59408412ea65" />
