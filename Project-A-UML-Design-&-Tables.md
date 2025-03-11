@@ -2,13 +2,14 @@
 
 UML Tables and Design
 
-Use Case ID	Use Case Name	Description	Actors	Preconditions	Postconditions
-UC1	Add Song	Allows the user to add a new song to the list.	User	None	A new song is added to the list.
-UC2	Remove Song	Allows the user to remove a song by title.	User	The song must exist in the list.	The song is removed from the list if found.
-UC3	Print All Songs	Displays all songs in the list.	User	None	A list of songs is displayed.
-UC4	Print Songs Over X Plays	Displays songs that have more than X plays.	User	At least one song should be in the list.	Displays a filtered list of songs with play counts exceeding X.
-UC5	Play a Song	Simulates playing a song, increasing play count.	User	The song must exist in the list.	The play count of the song increases by one.
-UC6	Exit	Exits the application.	User	None	The application closes.
+| Use Case ID | Use Case Name             | Description                                           | Actors | Preconditions                         | Postconditions                                          |
+|-------------|---------------------------|-------------------------------------------------------|--------|----------------------------------------|----------------------------------------------------------|
+| UC1         | Add Song                  | Allows the user to add a new song to the list.        | User   | None                                   | A new song is added to the list.                         |
+| UC2         | Remove Song               | Allows the user to remove a song by title.            | User   | The song must exist in the list.       | The song is removed from the list if found.              |
+| UC3         | Print All Songs           | Displays all songs in the list.                       | User   | None                                   | A list of songs is displayed.                            |
+| UC4         | Print Songs Over X Plays  | Displays songs that have more than X plays.           | User   | At least one song should be in the list. | Displays a filtered list of songs with play counts exceeding X. |
+| UC5         | Play a Song               | Simulates playing a song, increasing play count.      | User   | The song must exist in the list.       | The play count of the song increases by one.             |
+| UC6         | Exit                      | Exits the application.                                | User   | None                                   | The application closes.                                  |
 
 Case Diagram 
 
