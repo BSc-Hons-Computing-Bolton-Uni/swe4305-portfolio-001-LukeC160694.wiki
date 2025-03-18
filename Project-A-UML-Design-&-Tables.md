@@ -17,4 +17,5 @@ Case Diagram
 
 Class Diagram
 
-<img width="195" alt="- Artist String" src="https://github.com/user-attachments/assets/d94cf9d5-bc27-4d94-8301-8dbd28a5a5fa" />
+![image](https://github.com/user-attachments/assets/be536b50-80f9-4493-a0e5-590d93da9257)
+
