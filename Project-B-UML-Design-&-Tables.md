@@ -9,8 +9,10 @@
 
 UML Use case diagram
 
-<img width="292" alt="Screenshot 2025-03-10 at 14 40 50" src="https://github.com/user-attachments/assets/2a3c84c2-9e51-465b-91a5-fbb38906460d" />
+![image](https://github.com/user-attachments/assets/a6526c87-c891-47cf-b5c6-821b8856b849)
+
 
 UML Class diagram
 
-<img width="229" alt="Student" src="https://github.com/user-attachments/assets/f634622d-09af-4776-9f08-a5d72eb56fbd" />
+![o scanner  Scanner](https://github.com/user-attachments/assets/6dc4e6c7-2e84-44c4-8da6-f668f01e014e)
+
