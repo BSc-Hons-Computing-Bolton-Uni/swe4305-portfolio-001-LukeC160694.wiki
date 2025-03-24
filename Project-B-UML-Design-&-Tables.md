@@ -23,9 +23,7 @@ UML Class diagram
 
 ![o editStudent()  void](https://github.com/user-attachments/assets/9cc4ddff-ebe2-4d8d-8d86-4d573333f010)
 
-Black Box Testing Table 
-
-### ✅ Black Box Test Cases
+Black Box Test Cases
 
 | Test Case ID | Description                  | Input                                       | Expected Output            | Pass Criteria                                       |
 |--------------|------------------------------|---------------------------------------------|----------------------------|-----------------------------------------------------|
