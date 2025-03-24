@@ -26,8 +26,6 @@ Class Diagram
 
 Black Box Testing 
 
-### 🎵 Unit Test Cases for Song & Playlist Management
-
 | Test Case                          | Input                                                 | Expected Output                                               | Description                                                                 |
 |-----------------------------------|--------------------------------------------------------|----------------------------------------------------------------|-----------------------------------------------------------------------------|
 | Test Song Constructor             | Artist = Ed Sheeran, Title = Shape of You             | Song object created with artist Ed Sheeran, title Shape of You | Test the creation of a song object and correct initialisation.              |
