@@ -15,13 +15,13 @@ UML Use case table
 
 UML Use case diagram
 
-![RO_DIiKm48NtynJ3NUdYuXl8lQ28Yu9GV82XCvPWafPaiYZYkziVGqb85bcSxymatoqg1KtE0j2WKy0xE-C1WWnAVhI2bruJYrViA7p7zVOqYjk2Veagxe8_WEjv](https://github.com/user-attachments/assets/4b549b1b-b88e-4ed2-8e18-3d75c2fee226)
+![Student Marks Management System](https://github.com/user-attachments/assets/70436480-beb3-4e7a-a419-0a8acb0e2604)
 
 
 
 UML Class diagram
 
-![a modules SetString](https://github.com/user-attachments/assets/210ec1e8-c6c5-4818-95ca-a64415e8f047)
+![o editStudent()  void](https://github.com/user-attachments/assets/9cc4ddff-ebe2-4d8d-8d86-4d573333f010)
 
 Black Box Testing Table 
 
