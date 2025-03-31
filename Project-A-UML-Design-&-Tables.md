@@ -1,6 +1,6 @@
 [Home ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki)
 
-UML Tables and Design
+UML TABLES & DESIGNS
 
 | **Use Case**                  | **Actor**  | **Description**                                                         | **Precondition**                        | **Postcondition**                                      |
 |-------------------------------|------------|-------------------------------------------------------------------------|-----------------------------------------|--------------------------------------------------------|
@@ -15,16 +15,16 @@ UML Tables and Design
 | Play Song from Playlist       | User       | Play a song from a specific playlist                                    | Playlist and song exist                 | Song from playlist is played and its play count is updated |
 | Exit                          | User       | Exit the application                                                    | None                                    | Application is closed                                 |
 
-Case Diagram 
+CASE DIAGRAM
 
 ![Music Streaming System](https://github.com/user-attachments/assets/52e59ff2-e91d-4588-90bb-ae73201bf33b)
 
 
-Class Diagram
+CLASS DIAGRAM
 
 ![XPDFQzj04CNl-XHxgqCQw5cK415ACJXEGBwKqiD8cegbgrcpEpAueT-ziwkkqSI1NeprtloPtnDwY0o1vybL7ymNWiwXwP0PWubybeUVFfY0C41ddULp5NzPEaA0](https://github.com/user-attachments/assets/48e29509-0186-48aa-8934-ee489eefa36d)
 
-Black Box Testing 
+BLACK BOX TESTING
 
 | Test Case                          | Input                                                 | Expected Output                                               | Description                                                                 |
 |-----------------------------------|--------------------------------------------------------|----------------------------------------------------------------|-----------------------------------------------------------------------------|
