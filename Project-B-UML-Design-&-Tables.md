@@ -1,6 +1,6 @@
 [Home ](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki)
 
-UML Use case table 
+UML USE CASE TABLE
 
 | Use Case ID | Use Case Name           | Actor | Description                                                       | Preconditions                      | Postconditions                                | Basic Flow (Main Success Scenario)                                                                                  |
 |-------------|-------------------------|--------|-------------------------------------------------------------------|-------------------------------------|-----------------------------------------------|----------------------------------------------------------------------------------------------------------------------|
@@ -13,17 +13,17 @@ UML Use case table
 | UC7         | View Module Statistics  | Admin  | Displays mean, min, and max for a selected module                 | Module exists and has marks         | Statistics shown                              | 1. Admin selects Module Statistics. <br>2. Selects module. <br>3. System shows statistics. |
 | UC8         | View Grade Profile      | Admin  | Displays percentage breakdown of grades (A-F) for a module        | Module exists and has marks         | Grade profile chart/summary shown             | 1. Admin selects Grade Profile. <br>2. Selects module. <br>3. System shows breakdown by grade. |
 
-UML Use case diagram
+UML USE CASE DIAGRAM
 
 ![Student Marks Management System](https://github.com/user-attachments/assets/70436480-beb3-4e7a-a419-0a8acb0e2604)
 
 
 
-UML Class diagram
+UML CLASS DIAGRAM
 
 ![o editStudent()  void](https://github.com/user-attachments/assets/9cc4ddff-ebe2-4d8d-8d86-4d573333f010)
 
-Black Box Test Cases
+BLACK BOX TESTING
 
 | Test Case ID | Description                  | Input                                       | Expected Output            | Pass Criteria                                       |
 |--------------|------------------------------|---------------------------------------------|----------------------------|-----------------------------------------------------|
