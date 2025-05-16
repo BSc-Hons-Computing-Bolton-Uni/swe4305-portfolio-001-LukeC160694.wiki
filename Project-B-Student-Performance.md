@@ -12,3 +12,8 @@ course (3 year programme). The system should be user-friendly, efficient, and re
 1. Calculate the mean mark, minimum mark
 1. and maximum mark for each module
 1. Display a grade profile (the percentage of students obtaining each grade) per module
+
+### 📽️ Video Demonstrations
+
+- **[Project B – Video Demonstration](https://youtu.be/Us5IDS--vlU)**  
+  A demonstration of the Project B application, highlighting its main capabilities and user interactions.
