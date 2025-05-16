@@ -9,3 +9,8 @@ current number of times the song has been played. Your application should have t
 2. Remove a song from the list of songs;
 3. Print a list of all songs stored;
 4. Print a list of songs over a given number of plays
+
+### 📽️ Video Demonstrations
+
+- **[Project A – Video Demonstration](https://youtu.be/DQ_5vV7zd0A)**  
+  A walkthrough of the key features and functionalities implemented in Project A.
