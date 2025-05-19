@@ -13,10 +13,20 @@ However, one area I could have improved was my initial test planning. For the mu
 
  
 Limitations and Useful Extensions
+
+
 1.    Persistent Storage: Currently neither application can save data between sessions. Being able to implement a file I/O or have database integration would make both systems more useable in a real-world setting. 
+
+
 2.    Graphical User Interface (GUI): With both programs being console-based it may be intimidating to the non-technical user. Having a simple GUI could vastly improve the user experience.
+
+
 3.    Authentication and Permissions: for the student marks system a having user login capability that allows different roles to have specific access rights can be a benefit. This would help enhance the security in the future as well as making it more robust for different academic environments. 
+
+
 4.    Search and Sort Features: students or songs are currently only accessed via IDs or lists. Adding a feature for searching by name, sorting the students by grade, or filtering the different songs by genre type would help to enhance the functionality. 
+
+
 5.    Automated Grade Reports:  being able to generate reports that summarise a student’s performance or the grade distribution for specific modules would be a useful feature. Being able to export reports such as PDFs or CSV files would add a level of professional utility to the system. 
  
 
