@@ -1,3 +1,5 @@
+[Home](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki)
+
 Building both the music streaming application and the student marks and grades system in java was both challenging and rewarding. These projects challenged me to understand and apply object-oriented principles (OOP), managing user input and data structures more efficiently, as well as making me think critically about the software maintainability as well as its quality. 
 One main challenge I faced during the development was designing the class structures to adhere to OOP principles more effectively. In the music app, initially I put all functionality into a single class, which soon became unmanageable. Refactoring the code into separate classes, such as song, playlist etc, made me understand the importance of separation and helping the reusability. An example is placing playSong() logic inside the song class helped me understand encapsulation more clearly, instead of just duplicating it in multiple places.
  
