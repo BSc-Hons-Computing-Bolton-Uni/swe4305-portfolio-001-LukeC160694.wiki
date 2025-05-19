@@ -1,3 +1,5 @@
+[Home](https://github.com/BSc-Hons-Computing-Bolton-Uni/swe4305-portfolio-001-LukeC160694/wiki)
+
 Both Object-Oriented Programming (OOP) and Object-Oriented Design (OOD) are important concepts in today’s world of software development. They help to structure software modularly and flexibly by focusing on objects and classes. This report explores the core principles of both OOP and OOD. 
  
 
